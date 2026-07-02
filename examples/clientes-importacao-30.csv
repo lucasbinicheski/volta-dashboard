@@ -1,0 +1,31 @@
+name,phone,email,birthDate,notes,tags
+Ana Silva,5511990001001,ana.silva@example.com,1990-01-15,Cliente de manicure,vip;manicure
+Bruno Costa,5511990001002,bruno.costa@example.com,1988-02-22,Prefere atendimento de manha,barba
+Carla Mendes,5511990001003,carla.mendes@example.com,1995-03-09,Veio por indicacao,cabelo
+Daniel Rocha,5511990001004,daniel.rocha@example.com,1983-04-18,Gosta de lembrete mensal,vip;corte
+Eduarda Lima,5511990001005,eduarda.lima@example.com,1992-05-27,Cliente recorrente,manicure
+Felipe Alves,5511990001006,felipe.alves@example.com,1987-06-11,Atendimento aos sabados,barba;corte
+Gabriela Nunes,5511990001007,gabriela.nunes@example.com,1998-07-03,Compra kits de tratamento,vip;cabelo
+Henrique Martins,5511990001008,henrique.martins@example.com,1991-08-14,Prefere WhatsApp,barba
+Isabela Pinto,5511990001009,isabela.pinto@example.com,1994-09-29,Cliente nova,manicure
+Joao Ferreira,5511990001010,joao.ferreira@example.com,1985-10-07,Corte a cada 20 dias,corte
+Karen Souza,5511990001011,karen.souza@example.com,1996-11-19,Interessada em promocoes,cabelo;promocao
+Lucas Barbosa,5511990001012,lucas.barbosa@example.com,1989-12-05,Cliente VIP,vip;barba
+Mariana Araujo,5511990001013,mariana.araujo@example.com,1993-01-30,Faz pacote mensal,manicure;vip
+Nicolas Teixeira,5511990001014,nicolas.teixeira@example.com,1986-02-12,Prefere final da tarde,corte
+Olivia Ribeiro,5511990001015,olivia.ribeiro@example.com,1997-03-24,Cliente de aniversario no mes,cabelo
+Pedro Gomes,5511990001016,pedro.gomes@example.com,1984-04-02,Barba e cabelo,barba;corte
+Queila Dias,5511990001017,queila.dias@example.com,1999-05-16,Primeira compra recente,manicure
+Rafael Cardoso,5511990001018,rafael.cardoso@example.com,1990-06-28,Gosta de cupom,barba;promocao
+Sofia Campos,5511990001019,sofia.campos@example.com,1992-07-21,Fidelidade alta,vip;cabelo
+Thiago Moreira,5511990001020,thiago.moreira@example.com,1988-08-08,Corte simples,corte
+Ursula Monteiro,5511990001021,ursula.monteiro@example.com,1995-09-13,Atendimento quinzenal,manicure
+Victor Fernandes,5511990001022,victor.fernandes@example.com,1987-10-25,Cliente inativo potencial,barba
+Wesley Moraes,5511990001023,wesley.moraes@example.com,1991-11-06,Gosta de novidades,corte;promocao
+Ximena Castro,5511990001024,ximena.castro@example.com,1996-12-17,Cliente premium,vip;cabelo
+Yara Oliveira,5511990001025,yara.oliveira@example.com,1993-01-08,Prefere contato por mensagem,manicure
+Zeca Almeida,5511990001026,zeca.almeida@example.com,1982-02-20,Barba completa,barba
+Amanda Freitas,5511990001027,amanda.freitas@example.com,1998-03-31,Compra recorrente de produtos,vip;promocao
+Caio Santana,5511990001028,caio.santana@example.com,1989-04-10,Cabelo e sobrancelha,corte
+Bianca Lopes,5511990001029,bianca.lopes@example.com,1994-05-22,Atendimento mensal,cabelo;manicure
+Diego Ramos,5511990001030,diego.ramos@example.com,1986-06-04,Cliente para reativacao,barba;reativacao
